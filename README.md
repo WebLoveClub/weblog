@@ -1,6 +1,6 @@
 # weblog
 
-Sustainable Web Japan のお知らせや記事を公開するリポジトリです。
+Web Love Club のお知らせや記事を公開するリポジトリです。
 
 お知らせは [Releases](https://github.com/sustainableweb-jp/weblog/releases) をご覧ください。
 
